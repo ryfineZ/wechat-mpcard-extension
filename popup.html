@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>公众号名片获取器</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>公众号名片获取器</h1>
+      <p class="subtitle">自动提取页面中的 &lt;mp-common-profile&gt;</p>
+    </header>
+
+    <main>
+      <section class="status" id="status">正在读取当前页面...</section>
+      <section class="card-actions" id="actions" hidden>
+        <button id="copy-all" class="btn secondary" type="button">复制全部</button>
+      </section>
+      <section class="card-list" id="card-list"></section>
+    </main>
+
+    <footer class="app-footer">
+      <span id="hint">点击名片的“复制”按钮即可复制 HTML。</span>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
