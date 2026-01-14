@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "公众号名片获取器",
+  "version": "0.1.0",
+  "description": "从包含 <mp-common-profile> 的页面提取公众号名片并复制。",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "获取公众号名片",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": ["tabs", "clipboardWrite"],
+  "host_permissions": ["https://mp.weixin.qq.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://mp.weixin.qq.com/*"],
+      "js": ["content-script.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
